@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List - Table Style</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Todo List</h1>
+
+    <!-- Input row -->
+    <section class="input-row">
+      <input id="taskName" type="text" placeholder="Task name (e.g. Prepare report)" />
+
+      <input id="startDate" type="date" placeholder="Start Date" />
+      <input id="dueDate" type="date" placeholder="Due Date" />
+
+      <!-- ✅ Priority added back -->
+      <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+
+      <select id="status">
+        <option value="Pending" selected>Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+      </select>
+
+      <button id="addBtn" class="big-btn">Add</button>
+    </section>
+
+    <!-- Tasks table -->
+    <section class="table-wrap">
+      <table id="tasksTable">
+        <thead>
+          <tr>
+            <th>Task Name</th>
+            <th>Start Date</th>
+            <th>Due Date</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <!-- Rows inserted by JS -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
